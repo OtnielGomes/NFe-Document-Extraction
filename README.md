@@ -11,7 +11,9 @@
 
 **English** · [Português](README.pt-BR.md)
 
-The model reads a Brazilian DANFE. The code decides whether that reading can be trusted. Header and line-item agents extract the invoice; a deterministic validator, one repair attempt, and human review accept or hold each field.
+A DANFE still gets typed into the ERP. It arrives as a digital PDF or a phone photo. Access key, CNPJ, line items, and totals have to become JSON. A wrong digit in the CNPJ, or a total that does not add up, cannot be posted.
+
+The model reads the DANFE. The code decides whether that reading can be trusted. Header and line-item agents extract the invoice; a deterministic validator, one repair attempt, and human review accept or hold each field.
 
 > [!NOTE]
 > This repository is still in development. Evaluation, tracing, and monitoring already run through LangSmith. The public demo is not deployed yet. A later push to `main` is planned to publish a Hugging Face Space; see [`docs/deploy.md`](docs/deploy.md).

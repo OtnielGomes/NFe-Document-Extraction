@@ -11,7 +11,9 @@
 
 [English](README.md) · **Português**
 
-O modelo lê um DANFE. O código decide se essa leitura pode ser confiada. Agentes de cabeçalho e de itens extraem a nota; um validador determinístico, uma tentativa de reparo e a revisão humana aceitam ou retêm cada campo.
+A DANFE ainda é digitada no ERP. Ela chega em PDF digital ou em foto de celular. Chave de acesso, CNPJ, itens e totais precisam virar JSON. Um dígito errado no CNPJ, ou um total que não fecha, não pode entrar no lançamento.
+
+O modelo lê o DANFE. O código decide se essa leitura pode ser confiada. Agentes de cabeçalho e de itens extraem a nota; um validador determinístico, uma tentativa de reparo e a revisão humana aceitam ou retêm cada campo.
 
 > [!NOTE]
 > Este repositório ainda está em desenvolvimento. Avaliação, tracing e monitoramento já passam pelo LangSmith. A demonstração pública ainda não foi publicada. Um push futuro em `main` deve publicar um Space na Hugging Face; veja [`docs/deploy.md`](docs/deploy.md).
